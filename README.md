@@ -1,4 +1,4 @@
-# residencia_codes_examples
+# Residência Codes - Exemplos de Monorepo com Backend e Frontend
 
 Projeto de exemplo didático criado para que **iniciantes** entendam como funciona um **monorepo** — um único repositório que abriga múltiplos módulos — e como acontece a **comunicação entre backend e frontend** em uma aplicação web moderna.
 
